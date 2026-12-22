@@ -1,0 +1,22 @@
+
+# Composer dependencies
+/vendor/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration containing credentials
+/db.php
+/mail_config.php
+
+# Logs
+*.log
+
+# User uploads
+/uploads/
+
+# Operating system files
+.DS_Store
+Thumbs.db
